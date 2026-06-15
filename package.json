@@ -1,0 +1,58 @@
+{
+  "name": "tailwind-elements-ui",
+  "version": "1.0.1",
+  "description": "Interactive UI components for Tailwind CSS — modals, dropdowns, carousels, tooltips, and more.",
+  "keywords": [
+    "tailwindcss",
+    "tailwind",
+    "ui",
+    "components",
+    "modal",
+    "dropdown",
+    "carousel",
+    "tooltip",
+    "collapse"
+  ],
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yuliahrabets/tailwind-elements-ui.git"
+  },
+  "author": "yuliahrabets",
+  "license": "MIT",
+  "sideEffects": [
+    "**/*.css",
+    "**/*.min.js"
+  ],
+  "files": [
+    "css",
+    "js",
+    "types",
+    "plugin.cjs",
+    "src/css"
+  ],
+  "style": "./css/tailwind-elements-ui.min.css",
+  "sass": "./src/css/tailwind.scss",
+  "main": "./js/tailwind-elements-ui.umd.min.js",
+  "module": "./js/tailwind-elements-ui.es.min.js",
+  "types": "./types/tailwind-elements-ui.d.ts",
+  "exports": {
+    ".": {
+      "types": "./types/tailwind-elements-ui.d.ts",
+      "import": "./js/tailwind-elements-ui.es.min.js",
+      "require": "./js/tailwind-elements-ui.umd.min.js"
+    },
+    "./plugin": "./plugin.cjs",
+    "./plugin.cjs": "./plugin.cjs",
+    "./css": "./css/tailwind-elements-ui.min.css",
+    "./css/*": "./css/*",
+    "./js/*": "./js/*",
+    "./src/css/tailwind.scss": "./src/css/tailwind.scss"
+  },
+  "peerDependencies": {
+    "tailwindcss": ">=3.0.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
